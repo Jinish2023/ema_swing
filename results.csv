@@ -365,3 +365,6 @@ SerialNo,ScanDate,Ticker,StrategyType,Status,Strategy,EntryDate,Entry,StopLoss,T
 364,2026-11-27,MRPL.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-11-26. EMA200=165.24 (vs 20d ago: 163.01),,,141.87,,,,,,,,No,172.35,173.85,172.46,165.24
 365,2026-11-27,NAM-INDIA.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-11-26. EMA200=1032.04 (vs 20d ago: 1031.63),,,892.5,,,,,,,,No,1049.48,1043.14,1056.24,1032.04
 366,2026-11-27,WIPRO.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-11-26. EMA200=191.69 (vs 20d ago: 191.46),,,167.06,,,,,,,,No,190.62,189.46,184.35,191.69
+367,2026-12-03,FSL.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-03. EMA200=276.13 (vs 20d ago: 274.13),,,244.5,,,,,,,,No,281.94,283.71,281.18,276.13
+368,2026-12-03,SAGILITY.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-03. EMA200=43.70 (vs 20d ago: 43.49),,,37.39,,,,,,,,No,44.85,44.73,44.39,43.7
+369,2026-12-03,TATACOMM.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-03. EMA200=1722.10 (vs 20d ago: 1717.82),,,1483.42,,,,,,,,No,1732.34,1732.55,1728.06,1722.1
