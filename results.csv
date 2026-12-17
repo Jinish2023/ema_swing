@@ -370,3 +370,7 @@ SerialNo,ScanDate,Ticker,StrategyType,Status,Strategy,EntryDate,Entry,StopLoss,T
 369,2026-12-03,TATACOMM.NS,long_term_200ema,Open,Close crossed above rising EMA200 on 2026-12-03. EMA200=1722.10 (vs 20d ago: 1717.82),2026-12-10,1764.0,1483.42,,,,,,,,Yes,1732.34,1732.55,1728.06,1722.1
 370,2026-12-12,HFCL.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-10. EMA200=181.53 (vs 20d ago: 181.19),,,157.93,,,,,,,,No,179.67,187.86,204.15,181.53
 371,2026-12-12,UCOBANK.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-10, above EMA50 trend filter. EMA9=24.28 EMA21=24.25 EMA50=24.14",,,23.08,,,,,,,,No,24.28,24.25,24.14,25.62
+372,2026-12-17,GABRIEL.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-17, above EMA50 trend filter. EMA9=1480.95 EMA21=1479.26 EMA50=1454.61",,,1416.3,,,,,,,,No,1480.95,1479.26,1454.61,1290.84
+373,2026-12-17,KPIL.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-17. EMA200=1304.12 (vs 20d ago: 1301.88),,,1116.98,,,,,,,,No,1304.82,1315.75,1333.43,1304.12
+374,2026-12-17,TATACAP.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-17. EMA200=339.14 (vs 20d ago: 338.76),,,289.38,,,,,,,,No,338.86,339.52,339.27,339.14
+375,2026-12-17,TMCV.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-17. EMA200=418.79 (vs 20d ago: 417.06),,,356.7,,,,,,,,No,418.73,422.86,425.72,418.79
