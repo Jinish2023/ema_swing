@@ -374,3 +374,10 @@ SerialNo,ScanDate,Ticker,StrategyType,Status,Strategy,EntryDate,Entry,StopLoss,T
 373,2026-12-17,KPIL.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-17. EMA200=1304.12 (vs 20d ago: 1301.88),,,1116.98,,,,,,,,No,1304.82,1315.75,1333.43,1304.12
 374,2026-12-17,TATACAP.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-17. EMA200=339.14 (vs 20d ago: 338.76),,,289.38,,,,,,,,No,338.86,339.52,339.27,339.14
 375,2026-12-17,TMCV.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-17. EMA200=418.79 (vs 20d ago: 417.06),,,356.7,,,,,,,,No,418.73,422.86,425.72,418.79
+376,2026-12-18,CANBK.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-18. EMA200=127.47 (vs 20d ago: 126.46),,,110.12,,,,,,,,No,130.05,130.56,128.58,127.47
+377,2026-12-18,CARTRADE.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-18. EMA200=2564.52 (vs 20d ago: 2564.31),,,2210.26,,,,,,,,No,2572.92,2582.03,2648.03,2564.52
+378,2026-12-18,CEMPRO.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-18, above EMA50 trend filter. EMA9=1314.16 EMA21=1307.40 EMA50=1291.55",,,1309.23,,,,,,,,No,1314.16,1307.4,1291.55,1145.53
+379,2026-12-18,CENTRALBK.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-18. EMA200=32.86 (vs 20d ago: 32.69),,,28.37,,,,,,,,No,33.55,33.3,32.42,32.86
+380,2026-12-18,DIXON.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-18. EMA200=12886.14 (vs 20d ago: 12872.29),,,11000.7,,,,,,,,No,12771.1,12817.46,12831.72,12886.14
+381,2026-12-18,EMCURE.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-18, above EMA50 trend filter. EMA9=2235.71 EMA21=2226.49 EMA50=2147.60",,,2185.31,,,,,,,,No,2235.71,2226.49,2147.6,1881.77
+382,2026-12-18,ERIS.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-18, above EMA50 trend filter. EMA9=1286.98 EMA21=1283.23 EMA50=1271.55",,,1238.83,,,,,,,,No,1286.98,1283.23,1271.55,1330.51
