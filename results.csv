@@ -385,3 +385,10 @@ SerialNo,ScanDate,Ticker,StrategyType,Status,Strategy,EntryDate,Entry,StopLoss,T
 384,2026-12-22,LICI.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-22. EMA200=407.42 (vs 20d ago: 406.92),,,348.92,,,,,,,,No,410.92,408.79,405.35,407.42
 385,2026-12-22,NHPC.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-22. EMA200=77.02 (vs 20d ago: 76.94),,,65.53,,,,,,,,No,76.73,76.97,76.62,77.02
 386,2026-12-22,REDINGTON.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-22. EMA200=312.64 (vs 20d ago: 311.61),,,272.89,,,,,,,,No,313.81,319.94,333.85,312.64
+387,2026-12-23,ABBOTINDIA.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-23. EMA200=26743.64 (vs 20d ago: 26612.25),,,22886.25,,,,,,,,No,26975.43,27025.71,26797.52,26743.64
+388,2026-12-23,ABDL.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-23, above EMA50 trend filter. EMA9=817.61 EMA21=816.05 EMA50=780.27",,,790.82,,,,,,,,No,817.61,816.05,780.27,661.82
+389,2026-12-23,CGCL.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-23. EMA200=225.30 (vs 20d ago: 223.91),,,191.9,,,,,,,,No,232.65,234.23,236.69,225.3
+390,2026-12-23,CEATLTD.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-23. EMA200=3460.64 (vs 20d ago: 3438.84),,,2968.37,,,,,,,,No,3532.69,3537.3,3485.98,3460.64
+391,2026-12-23,CAMS.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-23. EMA200=730.05 (vs 20d ago: 728.63),,,623.35,,,,,,,,No,736.97,733.18,724.01,730.05
+392,2026-12-23,GESHIP.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-23, above EMA50 trend filter. EMA9=1586.34 EMA21=1586.09 EMA50=1551.60",,,1507.95,,,,,,,,No,1586.34,1586.09,1551.6,1417.4
+393,2026-12-23,TRIDENT.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-23. EMA200=24.50 (vs 20d ago: 24.39),,,20.99,,,,,,,,No,25.3,24.95,24.19,24.5
