@@ -392,3 +392,6 @@ SerialNo,ScanDate,Ticker,StrategyType,Status,Strategy,EntryDate,Entry,StopLoss,T
 391,2026-12-23,CAMS.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-23. EMA200=730.05 (vs 20d ago: 728.63),,,623.35,,,,,,,,No,736.97,733.18,724.01,730.05
 392,2026-12-23,GESHIP.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-23, above EMA50 trend filter. EMA9=1586.34 EMA21=1586.09 EMA50=1551.60",,,1507.95,,,,,,,,No,1586.34,1586.09,1551.6,1417.4
 393,2026-12-23,TRIDENT.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-23. EMA200=24.50 (vs 20d ago: 24.39),,,20.99,,,,,,,,No,25.3,24.95,24.19,24.5
+394,2026-12-24,GRASIM.NS,ema_confluence,Pending,"Confluence: fresh 9/21 EMA crossover + EMA9>EMA21>EMA50 alignment on 2026-12-24, above EMA50 trend filter. EMA9=3113.05 EMA21=3112.36 EMA50=3101.25",,,2936.0,,,,,,,,No,3113.05,3112.36,3101.25,3036.99
+395,2026-12-24,LICHSGFIN.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-24. EMA200=545.01 (vs 20d ago: 537.85),,,486.2,,,,,,,,No,559.71,568.96,564.29,545.01
+396,2026-12-24,SYNGENE.NS,long_term_200ema,Pending,Close crossed above rising EMA200 on 2026-12-24. EMA200=444.30 (vs 20d ago: 443.80),,,380.46,,,,,,,,No,440.95,441.26,429.81,444.3
